@@ -1,0 +1,79 @@
+{
+  "pose_name": "baddha_konasana",
+  "total_images": 60,
+  "successful_extractions": 60,
+  "joints": {
+    "left_elbow": {
+      "ideal_angle": 168.4,
+      "tolerance": 33.26,
+      "std_dev": 16.63,
+      "sample_count": 60
+    },
+    "right_elbow": {
+      "ideal_angle": 168.76,
+      "tolerance": 34.44,
+      "std_dev": 17.22,
+      "sample_count": 60
+    },
+    "left_shoulder": {
+      "ideal_angle": 36.55,
+      "tolerance": 40.0,
+      "std_dev": 96.81,
+      "sample_count": 60
+    },
+    "right_shoulder": {
+      "ideal_angle": 36.24,
+      "tolerance": 40.0,
+      "std_dev": 96.69,
+      "sample_count": 60
+    },
+    "left_wrist": {
+      "ideal_angle": 149.55,
+      "tolerance": 26.95,
+      "std_dev": 13.48,
+      "sample_count": 60
+    },
+    "right_wrist": {
+      "ideal_angle": 156.82,
+      "tolerance": 25.54,
+      "std_dev": 12.77,
+      "sample_count": 60
+    },
+    "left_hip": {
+      "ideal_angle": 74.98,
+      "tolerance": 30.8,
+      "std_dev": 15.4,
+      "sample_count": 60
+    },
+    "right_hip": {
+      "ideal_angle": 76.63,
+      "tolerance": 33.15,
+      "std_dev": 16.58,
+      "sample_count": 60
+    },
+    "left_knee": {
+      "ideal_angle": 21.88,
+      "tolerance": 19.46,
+      "std_dev": 9.73,
+      "sample_count": 60
+    },
+    "right_knee": {
+      "ideal_angle": 22.29,
+      "tolerance": 18.67,
+      "std_dev": 9.34,
+      "sample_count": 60
+    },
+    "left_ankle": {
+      "ideal_angle": 161.56,
+      "tolerance": 40.0,
+      "std_dev": 23.88,
+      "sample_count": 60
+    },
+    "right_ankle": {
+      "ideal_angle": 168.54,
+      "tolerance": 40.0,
+      "std_dev": 27.25,
+      "sample_count": 60
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "pose_name": "tadasana",
+  "total_images": 2,
+  "successful_extractions": 2,
+  "joints": {
+    "left_elbow": {
+      "ideal_angle": 173.23,
+      "tolerance": 15.0,
+      "std_dev": 2.68,
+      "sample_count": 2
+    },
+    "right_elbow": {
+      "ideal_angle": 176.51,
+      "tolerance": 21.24,
+      "std_dev": 10.62,
+      "sample_count": 2
+    },
+    "left_shoulder": {
+      "ideal_angle": 108.83,
+      "tolerance": 40.0,
+      "std_dev": 100.3,
+      "sample_count": 2
+    },
+    "right_shoulder": {
+      "ideal_angle": 80.2,
+      "tolerance": 40.0,
+      "std_dev": 71.96,
+      "sample_count": 2
+    },
+    "left_wrist": {
+      "ideal_angle": 170.38,
+      "tolerance": 15.0,
+      "std_dev": 6.11,
+      "sample_count": 2
+    },
+    "right_wrist": {
+      "ideal_angle": 175.68,
+      "tolerance": 22.35,
+      "std_dev": 11.17,
+      "sample_count": 2
+    },
+    "left_hip": {
+      "ideal_angle": 174.65,
+      "tolerance": 17.94,
+      "std_dev": 8.97,
+      "sample_count": 2
+    },
+    "right_hip": {
+      "ideal_angle": 169.01,
+      "tolerance": 15.41,
+      "std_dev": 7.7,
+      "sample_count": 2
+    },
+    "left_knee": {
+      "ideal_angle": 179.18,
+      "tolerance": 15.0,
+      "std_dev": 2.25,
+      "sample_count": 2
+    },
+    "right_knee": {
+      "ideal_angle": 178.9,
+      "tolerance": 15.0,
+      "std_dev": 1.71,
+      "sample_count": 2
+    },
+    "left_ankle": {
+      "ideal_angle": 143.51,
+      "tolerance": 40.0,
+      "std_dev": 47.77,
+      "sample_count": 2
+    },
+    "right_ankle": {
+      "ideal_angle": 140.71,
+      "tolerance": 40.0,
+      "std_dev": 44.62,
+      "sample_count": 2
+    }
+  }
+}

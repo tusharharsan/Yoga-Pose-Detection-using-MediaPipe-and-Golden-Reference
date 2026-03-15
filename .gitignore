@@ -1,0 +1,23 @@
+# Python virtual environment
+venv/
+env/
+.env
+
+# Python compilation files
+__pycache__/
+*.pyc
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.code-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Media files that are large
+*.mp4
+*.avi
+*.mov
+*.mkv

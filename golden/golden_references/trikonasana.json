@@ -1,0 +1,79 @@
+{
+  "pose_name": "trikonasana",
+  "total_images": 60,
+  "successful_extractions": 60,
+  "joints": {
+    "left_elbow": {
+      "ideal_angle": 172.64,
+      "tolerance": 20.74,
+      "std_dev": 10.37,
+      "sample_count": 60
+    },
+    "right_elbow": {
+      "ideal_angle": 173.24,
+      "tolerance": 15.0,
+      "std_dev": 7.19,
+      "sample_count": 60
+    },
+    "left_shoulder": {
+      "ideal_angle": 86.97,
+      "tolerance": 36.09,
+      "std_dev": 18.05,
+      "sample_count": 60
+    },
+    "right_shoulder": {
+      "ideal_angle": 121.04,
+      "tolerance": 35.33,
+      "std_dev": 17.66,
+      "sample_count": 60
+    },
+    "left_wrist": {
+      "ideal_angle": 162.62,
+      "tolerance": 40.0,
+      "std_dev": 21.19,
+      "sample_count": 60
+    },
+    "right_wrist": {
+      "ideal_angle": 174.35,
+      "tolerance": 30.05,
+      "std_dev": 15.02,
+      "sample_count": 60
+    },
+    "left_hip": {
+      "ideal_angle": 61.37,
+      "tolerance": 40.0,
+      "std_dev": 20.48,
+      "sample_count": 60
+    },
+    "right_hip": {
+      "ideal_angle": 147.13,
+      "tolerance": 31.72,
+      "std_dev": 15.86,
+      "sample_count": 60
+    },
+    "left_knee": {
+      "ideal_angle": 179.2,
+      "tolerance": 22.95,
+      "std_dev": 11.47,
+      "sample_count": 60
+    },
+    "right_knee": {
+      "ideal_angle": 177.74,
+      "tolerance": 15.0,
+      "std_dev": 4.94,
+      "sample_count": 60
+    },
+    "left_ankle": {
+      "ideal_angle": 140.57,
+      "tolerance": 24.34,
+      "std_dev": 12.17,
+      "sample_count": 60
+    },
+    "right_ankle": {
+      "ideal_angle": 160.39,
+      "tolerance": 38.79,
+      "std_dev": 19.39,
+      "sample_count": 60
+    }
+  }
+}

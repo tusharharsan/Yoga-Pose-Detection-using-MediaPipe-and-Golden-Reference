@@ -1,0 +1,79 @@
+{
+  "pose_name": "downdog",
+  "total_images": 60,
+  "successful_extractions": 60,
+  "joints": {
+    "left_elbow": {
+      "ideal_angle": 169.86,
+      "tolerance": 15.0,
+      "std_dev": 5.35,
+      "sample_count": 60
+    },
+    "right_elbow": {
+      "ideal_angle": 167.77,
+      "tolerance": 15.0,
+      "std_dev": 6.19,
+      "sample_count": 60
+    },
+    "left_shoulder": {
+      "ideal_angle": 175.34,
+      "tolerance": 17.73,
+      "std_dev": 8.86,
+      "sample_count": 60
+    },
+    "right_shoulder": {
+      "ideal_angle": 173.34,
+      "tolerance": 16.32,
+      "std_dev": 8.16,
+      "sample_count": 60
+    },
+    "left_wrist": {
+      "ideal_angle": 140.24,
+      "tolerance": 33.63,
+      "std_dev": 16.82,
+      "sample_count": 60
+    },
+    "right_wrist": {
+      "ideal_angle": 137.48,
+      "tolerance": 17.87,
+      "std_dev": 8.94,
+      "sample_count": 60
+    },
+    "left_hip": {
+      "ideal_angle": 61.68,
+      "tolerance": 27.22,
+      "std_dev": 13.61,
+      "sample_count": 60
+    },
+    "right_hip": {
+      "ideal_angle": 60.87,
+      "tolerance": 27.02,
+      "std_dev": 13.51,
+      "sample_count": 60
+    },
+    "left_knee": {
+      "ideal_angle": 178.4,
+      "tolerance": 15.0,
+      "std_dev": 4.08,
+      "sample_count": 60
+    },
+    "right_knee": {
+      "ideal_angle": 179.24,
+      "tolerance": 15.0,
+      "std_dev": 3.62,
+      "sample_count": 60
+    },
+    "left_ankle": {
+      "ideal_angle": 111.55,
+      "tolerance": 23.24,
+      "std_dev": 11.62,
+      "sample_count": 60
+    },
+    "right_ankle": {
+      "ideal_angle": 107.13,
+      "tolerance": 24.55,
+      "std_dev": 12.28,
+      "sample_count": 60
+    }
+  }
+}

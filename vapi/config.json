@@ -1,0 +1,23 @@
+{
+    "vapi_api_key": "",
+    "vapi_base_url": "https://api.vapi.ai",
+    "debounce": {
+        "temporal_threshold_frames": 60,
+        "temporal_threshold_seconds": 2.0,
+        "fps": 30,
+        "api_cooldown_seconds": 5,
+        "max_corrections_per_prompt": 2
+    },
+    "voice": {
+        "voice_id": "",
+        "model": "gpt-4",
+        "language": "en",
+        "speed": 1.0,
+        "tone": "encouraging_coach"
+    },
+    "session": {
+        "max_session_duration_minutes": 30,
+        "pose_hold_duration_seconds": 30,
+        "transition_pause_seconds": 5
+    }
+}

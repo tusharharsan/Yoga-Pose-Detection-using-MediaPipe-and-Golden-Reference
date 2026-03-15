@@ -1,0 +1,79 @@
+{
+  "pose_name": "utkata_konasana",
+  "total_images": 66,
+  "successful_extractions": 66,
+  "joints": {
+    "left_elbow": {
+      "ideal_angle": 165.77,
+      "tolerance": 40.0,
+      "std_dev": 88.36,
+      "sample_count": 66
+    },
+    "right_elbow": {
+      "ideal_angle": 166.42,
+      "tolerance": 40.0,
+      "std_dev": 89.52,
+      "sample_count": 66
+    },
+    "left_shoulder": {
+      "ideal_angle": 88.61,
+      "tolerance": 40.0,
+      "std_dev": 69.83,
+      "sample_count": 66
+    },
+    "right_shoulder": {
+      "ideal_angle": 83.57,
+      "tolerance": 40.0,
+      "std_dev": 62.88,
+      "sample_count": 66
+    },
+    "left_wrist": {
+      "ideal_angle": 174.89,
+      "tolerance": 40.0,
+      "std_dev": 28.13,
+      "sample_count": 66
+    },
+    "right_wrist": {
+      "ideal_angle": 177.45,
+      "tolerance": 40.0,
+      "std_dev": 31.36,
+      "sample_count": 66
+    },
+    "left_hip": {
+      "ideal_angle": 116.94,
+      "tolerance": 40.0,
+      "std_dev": 40.07,
+      "sample_count": 66
+    },
+    "right_hip": {
+      "ideal_angle": 116.47,
+      "tolerance": 40.0,
+      "std_dev": 41.58,
+      "sample_count": 66
+    },
+    "left_knee": {
+      "ideal_angle": 121.82,
+      "tolerance": 40.0,
+      "std_dev": 38.13,
+      "sample_count": 66
+    },
+    "right_knee": {
+      "ideal_angle": 120.97,
+      "tolerance": 40.0,
+      "std_dev": 39.33,
+      "sample_count": 66
+    },
+    "left_ankle": {
+      "ideal_angle": 142.95,
+      "tolerance": 40.0,
+      "std_dev": 31.91,
+      "sample_count": 66
+    },
+    "right_ankle": {
+      "ideal_angle": 139.18,
+      "tolerance": 40.0,
+      "std_dev": 32.32,
+      "sample_count": 66
+    }
+  }
+}

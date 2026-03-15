@@ -1,0 +1,79 @@
+{
+  "pose_name": "natarajasana",
+  "total_images": 60,
+  "successful_extractions": 60,
+  "joints": {
+    "left_elbow": {
+      "ideal_angle": 171.57,
+      "tolerance": 38.99,
+      "std_dev": 19.49,
+      "sample_count": 60
+    },
+    "right_elbow": {
+      "ideal_angle": 176.85,
+      "tolerance": 39.87,
+      "std_dev": 19.93,
+      "sample_count": 60
+    },
+    "left_shoulder": {
+      "ideal_angle": 128.23,
+      "tolerance": 40.0,
+      "std_dev": 44.38,
+      "sample_count": 60
+    },
+    "right_shoulder": {
+      "ideal_angle": 114.94,
+      "tolerance": 40.0,
+      "std_dev": 44.37,
+      "sample_count": 60
+    },
+    "left_wrist": {
+      "ideal_angle": 174.61,
+      "tolerance": 35.74,
+      "std_dev": 17.87,
+      "sample_count": 60
+    },
+    "right_wrist": {
+      "ideal_angle": 170.26,
+      "tolerance": 37.54,
+      "std_dev": 18.77,
+      "sample_count": 60
+    },
+    "left_hip": {
+      "ideal_angle": 128.29,
+      "tolerance": 40.0,
+      "std_dev": 35.49,
+      "sample_count": 60
+    },
+    "right_hip": {
+      "ideal_angle": 116.69,
+      "tolerance": 40.0,
+      "std_dev": 32.79,
+      "sample_count": 60
+    },
+    "left_knee": {
+      "ideal_angle": 150.69,
+      "tolerance": 40.0,
+      "std_dev": 43.18,
+      "sample_count": 60
+    },
+    "right_knee": {
+      "ideal_angle": 128.73,
+      "tolerance": 40.0,
+      "std_dev": 41.09,
+      "sample_count": 60
+    },
+    "left_ankle": {
+      "ideal_angle": 150.19,
+      "tolerance": 40.0,
+      "std_dev": 29.86,
+      "sample_count": 60
+    },
+    "right_ankle": {
+      "ideal_angle": 172.07,
+      "tolerance": 40.0,
+      "std_dev": 37.09,
+      "sample_count": 60
+    }
+  }
+}

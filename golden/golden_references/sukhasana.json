@@ -1,0 +1,79 @@
+{
+  "pose_name": "sukhasana",
+  "total_images": 23,
+  "successful_extractions": 23,
+  "joints": {
+    "left_elbow": {
+      "ideal_angle": 151.67,
+      "tolerance": 40.0,
+      "std_dev": 53.56,
+      "sample_count": 23
+    },
+    "right_elbow": {
+      "ideal_angle": 156.67,
+      "tolerance": 40.0,
+      "std_dev": 54.91,
+      "sample_count": 23
+    },
+    "left_shoulder": {
+      "ideal_angle": 45.78,
+      "tolerance": 40.0,
+      "std_dev": 63.81,
+      "sample_count": 23
+    },
+    "right_shoulder": {
+      "ideal_angle": 32.64,
+      "tolerance": 20.44,
+      "std_dev": 10.22,
+      "sample_count": 23
+    },
+    "left_wrist": {
+      "ideal_angle": 176.38,
+      "tolerance": 40.0,
+      "std_dev": 34.81,
+      "sample_count": 23
+    },
+    "right_wrist": {
+      "ideal_angle": 177.52,
+      "tolerance": 40.0,
+      "std_dev": 35.95,
+      "sample_count": 23
+    },
+    "left_hip": {
+      "ideal_angle": 97.45,
+      "tolerance": 29.14,
+      "std_dev": 14.57,
+      "sample_count": 23
+    },
+    "right_hip": {
+      "ideal_angle": 98.26,
+      "tolerance": 40.0,
+      "std_dev": 43.7,
+      "sample_count": 23
+    },
+    "left_knee": {
+      "ideal_angle": 25.41,
+      "tolerance": 26.32,
+      "std_dev": 13.16,
+      "sample_count": 23
+    },
+    "right_knee": {
+      "ideal_angle": 31.7,
+      "tolerance": 40.0,
+      "std_dev": 54.42,
+      "sample_count": 23
+    },
+    "left_ankle": {
+      "ideal_angle": 177.66,
+      "tolerance": 18.9,
+      "std_dev": 9.45,
+      "sample_count": 23
+    },
+    "right_ankle": {
+      "ideal_angle": 172.36,
+      "tolerance": 28.18,
+      "std_dev": 14.09,
+      "sample_count": 23
+    }
+  }
+}

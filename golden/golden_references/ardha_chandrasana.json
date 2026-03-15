@@ -1,0 +1,79 @@
+{
+  "pose_name": "ardha_chandrasana",
+  "total_images": 60,
+  "successful_extractions": 58,
+  "joints": {
+    "left_elbow": {
+      "ideal_angle": 173.39,
+      "tolerance": 15.0,
+      "std_dev": 6.29,
+      "sample_count": 58
+    },
+    "right_elbow": {
+      "ideal_angle": 173.22,
+      "tolerance": 15.0,
+      "std_dev": 4.8,
+      "sample_count": 58
+    },
+    "left_shoulder": {
+      "ideal_angle": 101.63,
+      "tolerance": 40.0,
+      "std_dev": 22.93,
+      "sample_count": 58
+    },
+    "right_shoulder": {
+      "ideal_angle": 98.53,
+      "tolerance": 40.0,
+      "std_dev": 22.31,
+      "sample_count": 58
+    },
+    "left_wrist": {
+      "ideal_angle": 170.92,
+      "tolerance": 17.43,
+      "std_dev": 8.71,
+      "sample_count": 58
+    },
+    "right_wrist": {
+      "ideal_angle": 165.1,
+      "tolerance": 25.91,
+      "std_dev": 12.95,
+      "sample_count": 58
+    },
+    "left_hip": {
+      "ideal_angle": 117.12,
+      "tolerance": 40.0,
+      "std_dev": 55.57,
+      "sample_count": 58
+    },
+    "right_hip": {
+      "ideal_angle": 115.89,
+      "tolerance": 40.0,
+      "std_dev": 56.11,
+      "sample_count": 58
+    },
+    "left_knee": {
+      "ideal_angle": 179.73,
+      "tolerance": 15.0,
+      "std_dev": 4.76,
+      "sample_count": 58
+    },
+    "right_knee": {
+      "ideal_angle": 177.52,
+      "tolerance": 15.0,
+      "std_dev": 3.94,
+      "sample_count": 58
+    },
+    "left_ankle": {
+      "ideal_angle": 156.26,
+      "tolerance": 40.0,
+      "std_dev": 35.06,
+      "sample_count": 58
+    },
+    "right_ankle": {
+      "ideal_angle": 154.13,
+      "tolerance": 40.0,
+      "std_dev": 26.83,
+      "sample_count": 58
+    }
+  }
+}
